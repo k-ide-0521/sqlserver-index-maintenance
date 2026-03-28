@@ -1,0 +1,21 @@
+﻿通知メールサンプル
+
+From: system-server@example.co.jp
+Sent: Thursday, March 26, 2026 3:30 AM
+To: system-group@example.co.jp
+Subject: [一部失敗]インデックスメンテナンス - SAMPLE_DB (2026/03/26)
+
+インデックスメンテナンス結果
+(2026/03/26 3:30)
+==================================================
+[処理インデックス一覧]
+■dbo.SAMPLE_TABLE1
+  インデックス名 : IX_SAMPLE1_1
+  断片化率       : 50.0%
+  処理           : REBUILD（失敗: タイムアウトが発生しました。）
+■dbo.SAMPLE_TABLE2
+  インデックス名 : IX_SAMPLE2_1
+  断片化率       : 20.0%
+  処理           : REORGANIZE（成功）
+==================================================
+ログファイル: D:\Logs\IndexMaintenance\20260326_033000.log
