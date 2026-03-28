@@ -1,4 +1,4 @@
-# IndexMaintenanceSample
+# IndexMaintenance
 
 ## 概要
 
