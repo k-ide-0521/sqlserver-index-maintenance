@@ -1,0 +1,2 @@
+# sqlserver-index-maintenance
+SQLServerのインデックス断片化率に応じて、再構成もしくは再構築を実行するPowerShellスクリプト
